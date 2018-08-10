@@ -19,5 +19,9 @@ ENTRYPOINT ["java","-jar","-Duser.timezone=GMT+08","-Dfile.encoding=utf-8","/opt
 RUN ln -sf /usr/share/zoneinfo/Asia/Shanghai  /etc/localtime
 EXPOSE 8080
 ```
-
+```bash
 docker build -t app/web-api ./
+docker run --name web-api -p 8080:8080 -d app/web-api
+```
+
+
