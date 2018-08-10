@@ -1,5 +1,7 @@
 mvn clean compile package 
+
 打包以后就可以自行dockerfile了
+
 ```text
 FROM java:8
 ENV LANG=zh_CN.UTF-8
@@ -17,3 +19,5 @@ ENTRYPOINT ["java","-jar","-Duser.timezone=GMT+08","-Dfile.encoding=utf-8","/opt
 RUN ln -sf /usr/share/zoneinfo/Asia/Shanghai  /etc/localtime
 EXPOSE 8080
 ```
+
+docker build -t app/web-api ./
