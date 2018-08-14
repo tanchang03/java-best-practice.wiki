@@ -1,4 +1,3 @@
-# StringUtils之动态参数占位
 
 ```java
 	public static void main(String[] args) {
